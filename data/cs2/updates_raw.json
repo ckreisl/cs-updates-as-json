@@ -1,5 +1,28 @@
 [
     {
+        "gid": "697658505892463123",
+        "clanid": "3381077",
+        "posterid": "0",
+        "headline": "Counter-Strike 2 Update",
+        "posttime": 1797462593,
+        "updatetime": 1797462593,
+        "body": "[p]\\[ SINGAPORE 2026 MAJOR ][/p][list][*][p]Champions Autograph Stickers are now available for purchase in the Major Shop, congratulations to FURIA![/p][/*][*][p]All stickers in the Major Shop are now on sale.[/p][/*][/list][p]\\[ MAPS ][/p][p]Cache[/p][list][*][p]Fixed a pixel gap on ammo crates in Bombsite A[/p][/*][/list][p]Mirage:[/p][list][*][p]Fixed a pixel gap and bullet penetration in Bombsite A[/p][/*][/list][p]Inferno[/p][list][*][p]Adjusted map visibility to prevent disappearing geometry[/p][/*][*][p]Added grenade clips underneath manhole cover[/p][/*][/list][p]\\[ MISC ][/p][list][*][p]Added the next collection of service medals that will become available starting January 1, 2027.[/p][/*][*][p]Stability improvements.[/p][/*][/list]",
+        "commentcount": 190,
+        "tags": [
+            "patchnotes",
+            "mod_reviewed",
+            "ModAct_1787316731_1797465174_0"
+        ],
+        "language": 0,
+        "hidden": 0,
+        "forum_topic_id": "565928216801458442",
+        "event_gid": "697658505892463122",
+        "voteupcount": 2065,
+        "votedowncount": 360,
+        "ban_check_result": 0,
+        "banned": 0
+    },
+    {
         "gid": "694278269818635489",
         "clanid": "3381077",
         "posterid": "0",
